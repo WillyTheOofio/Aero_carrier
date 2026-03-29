@@ -1,0 +1,7 @@
+# Arduino 編譯暫存檔
+*.elf
+*.hex
+*.bin
+*.eep
+build/
+.vscode/
